@@ -16,7 +16,7 @@ AI Insights provides informational summaries. Review its findings against your r
 
 ## Credits and purchases
 
-Receipt scanning and photo import require sign-in and may use credits as shown in the app. Credits are used for eligible features within EasyMove. The checkout screen shows the price and available payment method. Apple or the applicable checkout provider processes payments, and refund requests follow that provider's process and applicable law. Statutory consumer rights apply.
+Receipt scanning and photo import require sign-in and may use credits as shown in the app. Credits are used for eligible features within EasyMove. Review the price and payment method shown at checkout before completing a purchase. Refunds are subject to the applicable checkout terms and law. Statutory consumer rights apply.
 
 ## Account deletion and support
 
