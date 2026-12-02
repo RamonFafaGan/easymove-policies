@@ -1,14 +1,14 @@
-# EasyMove Privacy Policy
+# EasyMovex Privacy Policy
 
 Last updated: December 2, 2026
 
-This notice explains how the EasyMove iOS app and related services use your information. Contact the app operator at [fafagan369@yahoo.com](mailto:fafagan369@yahoo.com) for privacy requests.
+This notice explains how the EasyMovex iOS app and related services use your information. Contact the app operator at [fafagan369@yahoo.com](mailto:fafagan369@yahoo.com) for privacy requests.
 
 ## Information and purposes
 
 - **Ledger and receipts.** Transactions and budgets are stored on your device. The app accesses the camera or selected photos when you choose to scan or import a receipt. Receipt text recognition runs on your device.
 - **Account and credits.** When you use account features, the service processes sign-in information, account identifiers, and credit balances or purchase records to authenticate you, manage credits, and verify purchases.
-- **Payments.** Payments are processed through the service shown at checkout. EasyMove processes order identifiers, transaction status, or purchase verification data to deliver credits and address payment issues.
+- **Payments.** Payments are processed through the service shown at checkout. EasyMovex processes order identifiers, transaction status, or purchase verification data to deliver credits and address payment issues.
 - **Diagnostics and attribution.** The app may collect technical or usage information, such as app and device details, diagnostics, and usage events, to troubleshoot and operate the service. AppsFlyer may receive attribution information to measure app installations and campaigns.
 - **Support.** If you contact us, we use the information you send to respond and resolve your request.
 - **AI Insights.** Apple Intelligence can generate insights on supported devices. When you configure a custom AI API and request an analysis, the selected period's aggregate spending figures are sent to your chosen endpoint. That request excludes receipt images, individual entries, merchant names, and notes. Your custom provider handles the request under its own privacy terms. The app stores custom API configuration and credentials in the device's Keychain.

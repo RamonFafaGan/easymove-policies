@@ -1,10 +1,10 @@
-# EasyMove User Agreement
+# EasyMovex User Agreement
 
 Last updated: December 2, 2026
 
-## Using EasyMove
+## Using EasyMovex
 
-EasyMove helps you record transactions, scan receipts, track budgets, and review spending. This agreement applies to the EasyMove iOS app and its related services. You can contact the app operator at [fafagan369@yahoo.com](mailto:fafagan369@yahoo.com).
+EasyMovex helps you record transactions, scan receipts, track budgets, and review spending. This agreement applies to the EasyMovex iOS app and its related services. You can contact the app operator at [fafagan369@yahoo.com](mailto:fafagan369@yahoo.com).
 
 Use the app lawfully and only scan or import material you have permission to use. You are responsible for your account and for reviewing transaction details before saving them. Do not misuse the service or attempt to access another person's account.
 
@@ -16,7 +16,7 @@ AI Insights provides informational summaries. Review its findings against your r
 
 ## Credits and purchases
 
-Receipt scanning and photo import require sign-in and may use credits as shown in the app. Credits are used for eligible features within EasyMove. Review the price and payment method shown at checkout before completing a purchase. Refunds are subject to the applicable checkout terms and law. Statutory consumer rights apply.
+Receipt scanning and photo import require sign-in and may use credits as shown in the app. Credits are used for eligible features within EasyMovex. Review the price and payment method shown at checkout before completing a purchase. Refunds are subject to the applicable checkout terms and law. Statutory consumer rights apply.
 
 ## Account deletion and support
 
